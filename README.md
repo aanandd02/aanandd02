@@ -1,18 +1,174 @@
-# 💫 About Me:
-Hi, I'm Anand Shukla 👋<br>Backend Engineer · IIIT Nagpur · LeetCode Knight<br>🔭 I'm currently working on an AI HR Email Automation System — sending 500+ personalized cold emails using Groq LLaMA 3.3 & Google Sheets API.<br>👯 I'm looking to collaborate on backend-heavy, production-grade systems — microservices, event-driven pipelines, and scalable API design.<br>🌱 I'm currently learning advanced System Design & Distributed Systems — deepening my knowledge of event-driven architectures and cloud-native patterns.<br>💬 Ask me about Node.js, AWS Lambda, REST APIs, DSA — or anything around building scalable backend systems from scratch.<br>⚡ Fun fact: I'm a LeetCode Knight with a contest rating of 2006 — ranking in the top 2.44% globally with 400+ problems solved. I debug code faster than I debug my sleep schedule.
+# 👋 Hi, I'm Anand Shukla
 
+### Backend Engineer · AI/LLM Engineer · LeetCode Knight
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aanandd02) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aanandd02) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/aanand_shukla01) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aanandd9076@gmail.com) 
+I'm a Backend Engineer focused on building **scalable backend systems, distributed architectures, and production-grade AI/LLM applications**.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aanandd02&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aanandd02&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aanandd02&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+🎓 B.Tech in Electronics & Communication Engineering at **IIIT Nagpur**  
+💻 Experienced with **Node.js, Python, FastAPI, AWS, PostgreSQL, MongoDB, MySQL & Elasticsearch**  
+🤖 Building with **RAG, Agentic AI, LangGraph, LangChain, LLM APIs & Vector Search**  
+⚡ LeetCode Knight · **2006 Contest Rating · Top 2.44% Globally · 400+ Problems Solved**
 
 ---
-[![](https://visitcount.itsvg.in/api?id=aanandd02&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 What I Work On
+
+- 🏗️ **Backend Engineering** — scalable REST APIs, microservices and distributed systems
+- ☁️ **Cloud & Serverless** — AWS Lambda, EC2, API Gateway, S3, SQS, SNS & CloudWatch
+- 🤖 **AI / LLM Applications** — RAG systems, AI agents, tool calling and multimodal AI
+- 🔎 **Retrieval Systems** — embeddings, semantic search, hybrid search and reranking
+- 🧠 **Agentic AI** — LangGraph workflows, multi-tool agents and autonomous task execution
+- 🗄️ **Data & Storage** — PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch & DynamoDB
+- ⚙️ **Distributed Systems** — event-driven architectures, asynchronous processing and concurrency
+
+---
+
+## 🔭 Currently Building
+
+### 🤖 AI HR Email Automation System
+
+An AI-powered system for automating personalized recruitment outreach.
+
+- Generates personalized cold emails using **LLMs**
+- Integrates with **Google Sheets API**
+- Automates large-scale email workflows
+- Designed around scalable backend and asynchronous processing
+
+---
+
+## 💼 Experience
+
+### SDE Intern — Synup
+**Jan 2026 – Apr 2026**
+
+- Architected a serverless microservices pipeline using **AWS Lambda, MySQL and Elasticsearch**
+- Designed event-driven fan-out processing workflows
+- Resolved distributed concurrency issues using transaction-safe MySQL updates
+- Improved reliability and reduced processing failures by approximately **40%**
+
+### SDE Intern — BrandX
+**Oct 2025 – Jan 2026**
+
+- Developed a concurrency-safe booking system using **Node.js and MongoDB**
+- Implemented atomic slot allocation and reservation workflows
+- Optimized database queries and introduced compound indexes
+- Reduced API latency by approximately **35% under peak traffic**
+
+---
+
+## 🧠 Featured Projects
+
+### 🔹 Enterprise RAG & Agent Platform
+
+**Python · FastAPI · LangGraph · Qdrant · PostgreSQL · Redis · Docker**
+
+Production-style AI knowledge platform supporting enterprise document retrieval and autonomous agents.
+
+- Built document ingestion for **PDF/DOCX knowledge bases**
+- Implemented semantic chunking, embeddings, hybrid retrieval and reranking
+- Developed a **LangGraph multi-tool agent**
+- Added query rewriting, knowledge retrieval, web search and PostgreSQL tools
+- Implemented asynchronous processing with **Redis, Celery and Docker**
+- Built RAG evaluation pipelines using **RAGAS**
+- Evaluated retrieval quality, answer relevance and faithfulness
+
+---
+
+### 🔹 AI Code Intelligence & Review Agent
+
+**Python · FastAPI · React · LLM APIs · Qdrant · Tree-sitter · Docker**
+
+Repository-aware AI coding assistant for understanding, reviewing and improving codebases.
+
+- Indexed source code for semantic search
+- Built repository-aware code analysis workflows
+- Implemented code search, issue investigation and test generation
+- Added tool-calling workflows for structured patch recommendations
+- Used **Tree-sitter** for language-aware code chunking
+
+---
+
+### 🔹 Multimodal Document Intelligence
+
+**Python · FastAPI · Vision LLM · OCR · OpenCV · AWS S3 · SQS · Lambda**
+
+AI-powered document processing pipeline for invoices and business documents.
+
+- Combined OCR and vision-language models for document understanding
+- Generated structured JSON from unstructured documents
+- Designed asynchronous **S3 → SQS → Lambda** processing
+- Added validation, confidence scoring and failure handling
+
+---
+
+## 🛠️ Tech Stack
+
+### 👨‍💻 Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### 🤖 AI / LLM
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B61FF?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+
+### 🔍 RAG & Vector Search
+![Qdrant](https://img.shields.io/badge/Qdrant-FF4F64?style=for-the-badge)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+
+`RAG` · `Embeddings` · `Semantic Search` · `Hybrid Search` · `Reranking` · `AI Evaluation`
+
+### ⚙️ Backend
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+
+`REST APIs` · `WebSockets` · `JWT` · `Microservices` · `Event-Driven Architecture`
+
+### 🗄️ Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
+
+### ☁️ Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+`AWS Lambda` · `EC2` · `API Gateway` · `S3` · `SQS` · `SNS` · `CloudWatch`
+
+---
+
+## 🏆 Achievements
+
+🏅 **LeetCode Knight**  
+📈 **2006 Contest Rating**  
+🌎 **Top 2.44% Globally**  
+🧩 **400+ DSA Problems Solved**  
+⚙️ **6+ Backend Systems Built & Deployed**
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aanandd02)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aanandd02)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aanandd9076@gmail.com)
+
+---
+
+### 💡 Building systems, solving problems, and turning ideas into production.
+
+![Profile Views](https://komarev.com/ghpvc/?username=aanandd02&label=Profile%20Views&color=0e75b6&style=flat)

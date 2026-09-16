@@ -5,28 +5,24 @@
 I build **scalable backend systems and production-grade AI applications**, with a focus on **distributed systems, cloud-native architectures, intelligent retrieval, and agentic workflows**.
 
 🎓 B.Tech in Electronics & Communication Engineering — **IIIT Nagpur**  
-⚙️ Backend — **Python · FastAPI · Node.js · Express.js · REST APIs · Microservices**  
-🤖 AI/LLM — **RAG · Agentic AI · LangGraph · LangChain · Tool Calling · Multimodal AI**  
-☁️ Cloud — **AWS Lambda · EC2 · API Gateway · S3 · SQS · SNS**  
-🧠 Problem Solving — **LeetCode Knight · 2006 Rating · Top 2.44% · 400+ Problems**
+⚙️ Backend Engineering · 🤖 AI / LLM · ☁️ Cloud & Distributed Systems  
+🧠 **LeetCode Knight · 2006 Rating · Top 2.44% · 400+ Problems Solved**
 
 ---
 
 ## 🧠 About Me
 
-I'm interested in building systems where **backend engineering, distributed systems, and AI intersect**.
+I'm interested in building systems where **backend engineering and AI intersect**.
 
-My work revolves around:
+My work focuses on:
 
-- Designing scalable and reliable backend services
-- Building event-driven and asynchronous architectures
-- Developing production-style RAG and AI agent systems
-- Working with vector databases and intelligent retrieval
-- Solving concurrency and distributed-systems problems
-- Designing cloud-native applications on AWS
-- Applying strong data structures and algorithmic problem solving
-
-I care about **system reliability, clean architecture, performance, and practical engineering**.
+- Scalable backend services and REST APIs
+- Microservices and event-driven architectures
+- Distributed systems and concurrency
+- RAG and intelligent information retrieval
+- Agentic AI and multi-tool workflows
+- Cloud-native and serverless applications
+- Performance, reliability and system design
 
 ---
 
@@ -38,23 +34,35 @@ I care about **system reliability, clean architecture, performance, and practica
 
 Production-style enterprise knowledge platform combining **RAG with autonomous multi-tool agents**.
 
-### What I built
+- Built a complete PDF/DOCX document ingestion and retrieval pipeline
+- Implemented semantic chunking, embeddings, hybrid search and reranking
+- Developed a LangGraph-based multi-tool agent
+- Added query rewriting, knowledge retrieval, web search and PostgreSQL tools
+- Implemented conversational memory and multi-step workflows
+- Built asynchronous document processing using Redis and Celery
+- Added RAGAS evaluation for retrieval quality, relevance and faithfulness
+- Containerized the complete system using Docker
 
-- Complete **PDF/DOCX document ingestion pipeline**
-- Semantic chunking and embedding generation
-- **Hybrid retrieval** combining semantic and keyword search
-- Retrieval **reranking** for improved context selection
-- LangGraph-based multi-tool agent
-- Query rewriting and intelligent retrieval workflows
-- Web search and PostgreSQL tools
-- Conversation memory
-- Asynchronous document processing using **Redis + Celery**
-- Dockerized distributed processing architecture
-- **RAGAS evaluation pipeline** for retrieval quality, relevance and faithfulness
+**Core Technologies**
 
-### Core Concepts
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-FF4F64?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-`RAG` `Agentic AI` `LangGraph` `Hybrid Search` `Reranking` `Embeddings` `Tool Calling` `AI Evaluation`
+**AI Capabilities**
+
+![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-8E44AD?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-2980B9?style=flat-square)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-16A085?style=flat-square)
+![Reranking](https://img.shields.io/badge/Reranking-D35400?style=flat-square)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-2C3E50?style=flat-square)
+![RAGAS](https://img.shields.io/badge/RAGAS-E67E22?style=flat-square)
 
 ---
 
@@ -62,23 +70,31 @@ Production-style enterprise knowledge platform combining **RAG with autonomous m
 
 **Python · FastAPI · React · LLM APIs · Qdrant · Tree-sitter · Docker**
 
-A repository-aware AI coding assistant designed to understand and reason over large codebases.
+Repository-aware AI coding assistant for understanding, reviewing and improving large codebases.
 
-### What I built
+- Built semantic indexing for source-code repositories
+- Implemented repository-aware code search and contextual retrieval
+- Developed workflows for repository analysis and issue investigation
+- Added automated test-generation workflows
+- Generated structured patch recommendations
+- Implemented language-aware code chunking using Tree-sitter
+- Used vector retrieval to provide relevant code context to LLMs
 
-- Semantic indexing of source-code repositories
-- Repository-aware code search
-- Context-aware code explanations and reviews
-- Agentic workflow for repository analysis
-- Issue investigation and debugging workflows
-- Automated test-generation workflows
-- Structured patch recommendations
-- Language-aware source-code chunking using **Tree-sitter**
-- Vector retrieval for relevant code context
+**Core Technologies**
 
-### Core Concepts
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Qdrant](https://img.shields.io/badge/Qdrant-FF4F64?style=flat-square)
+![Tree-sitter](https://img.shields.io/badge/Tree--sitter-59666C?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-`Code RAG` `AI Agents` `Tree-sitter` `Vector Search` `Semantic Search` `Tool Calling`
+**AI Capabilities**
+
+![Code RAG](https://img.shields.io/badge/Code_RAG-6C5CE7?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-8E44AD?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-16A085?style=flat-square)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-2C3E50?style=flat-square)
 
 ---
 
@@ -86,21 +102,25 @@ A repository-aware AI coding assistant designed to understand and reason over la
 
 **Python · FastAPI · Vision LLM · OCR · OpenCV · AWS S3 · SQS · Lambda**
 
-Scalable AI pipeline for extracting structured information from invoices and business documents.
+AI-powered document processing pipeline for invoices and business documents.
 
-### What I built
+- Combined OCR and vision-language models for document understanding
+- Extracted structured JSON from unstructured documents
+- Designed asynchronous S3 → SQS → Lambda processing
+- Added validation and confidence scoring
+- Implemented failure handling for document-processing workloads
+- Designed the architecture for scalable serverless execution
 
-- OCR-based document extraction
-- Vision-language model integration
-- Structured JSON generation
-- Document validation
-- Confidence scoring
-- Asynchronous **S3 → SQS → Lambda** processing
-- Failure handling and scalable serverless execution
+**Core Technologies**
 
-### Core Concepts
-
-`Multimodal AI` `Vision LLM` `OCR` `OpenCV` `AWS Lambda` `SQS` `Serverless`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![OCR](https://img.shields.io/badge/OCR-34495E?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![SQS](https://img.shields.io/badge/SQS-FF9900?style=flat-square&logo=amazonsqs&logoColor=white)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 
 ---
 
@@ -112,11 +132,9 @@ Scalable AI pipeline for extracting structured information from invoices and bus
 
 - Architected a **serverless microservices pipeline** using AWS Lambda, MySQL and Elasticsearch
 - Designed event-driven fan-out processing across distributed services
-- Resolved a critical **race condition** using transaction-safe MySQL updates
+- Resolved a critical race condition using transaction-safe MySQL updates
 - Improved consistency and reliability of distributed workflows
 - Reduced processing failures by approximately **40%**
-
----
 
 ### SDE Intern — BrandX
 
@@ -142,11 +160,17 @@ Scalable AI pipeline for extracting structured information from invoices and bus
 
 ## ⚙️ Backend Engineering
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-`REST APIs` · `WebSockets` · `JWT Authentication` · `Microservices` · `Event-Driven Architecture` · `Asynchronous Processing`
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![WebSockets](https://img.shields.io/badge/WebSockets-4353FF?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-2C3E50?style=flat-square)
+![Event Driven](https://img.shields.io/badge/Event--Driven_Architecture-16A085?style=flat-square)
+![Async Processing](https://img.shields.io/badge/Async_Processing-8E44AD?style=flat-square)
 
 ---
 
@@ -157,10 +181,20 @@ Scalable AI pipeline for extracting structured information from invoices and bus
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B61FF?style=for-the-badge)
 ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
 
-`RAG` · `Prompt Engineering` · `Agentic AI` · `Tool Calling` · `Function Calling` · `Embeddings` · `Semantic Search` · `Hybrid Search` · `Reranking` · `Multimodal AI` · `AI Evaluation`
+![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8E44AD?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-9B59B6?style=flat-square)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-2C3E50?style=flat-square)
+![Function Calling](https://img.shields.io/badge/Function_Calling-34495E?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-2980B9?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-16A085?style=flat-square)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-1ABC9C?style=flat-square)
+![Reranking](https://img.shields.io/badge/Reranking-D35400?style=flat-square)
+![Multimodal AI](https://img.shields.io/badge/Multimodal_AI-E67E22?style=flat-square)
+![AI Evaluation](https://img.shields.io/badge/AI_Evaluation-C0392B?style=flat-square)
 
 ---
 
@@ -169,7 +203,12 @@ Scalable AI pipeline for extracting structured information from invoices and bus
 ![Qdrant](https://img.shields.io/badge/Qdrant-FF4F64?style=for-the-badge)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
-`Vector Search` · `Semantic Search` · `Hybrid Search` · `Embeddings` · `Reranking` · `Retrieval Evaluation`
+![Vector Search](https://img.shields.io/badge/Vector_Search-2980B9?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-16A085?style=flat-square)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-1ABC9C?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-8E44AD?style=flat-square)
+![Reranking](https://img.shields.io/badge/Reranking-D35400?style=flat-square)
+![Retrieval Evaluation](https://img.shields.io/badge/Retrieval_Evaluation-C0392B?style=flat-square)
 
 ---
 
@@ -187,36 +226,63 @@ Scalable AI pipeline for extracting structured information from invoices and bus
 ## ☁️ Cloud & DevOps
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F00?style=for-the-badge)
+![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![SQS](https://img.shields.io/badge/SQS-FF9900?style=for-the-badge&logo=amazonsqs&logoColor=white)
+![SNS](https://img.shields.io/badge/SNS-FF9900?style=for-the-badge)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-`AWS Lambda` · `EC2` · `API Gateway` · `S3` · `SQS` · `SNS` · `CloudWatch` · `Docker` · `Celery`
-
 ---
 
 # 🏆 Competitive Programming
 
-### LeetCode Knight
+## LeetCode Knight
 
 **2006 Contest Rating · Top 2.44% Globally · 400+ Problems Solved**
 
-Focused on:
-
-`Data Structures` · `Algorithms` · `Graphs` · `Dynamic Programming` · `Trees` · `Binary Search` · `Greedy` · `Advanced Problem Solving`
+![Data Structures](https://img.shields.io/badge/Data_Structures-2C3E50?style=flat-square)
+![Algorithms](https://img.shields.io/badge/Algorithms-34495E?style=flat-square)
+![Graphs](https://img.shields.io/badge/Graphs-2980B9?style=flat-square)
+![Dynamic Programming](https://img.shields.io/badge/Dynamic_Programming-8E44AD?style=flat-square)
+![Trees](https://img.shields.io/badge/Trees-16A085?style=flat-square)
+![Binary Search](https://img.shields.io/badge/Binary_Search-D35400?style=flat-square)
+![Greedy](https://img.shields.io/badge/Greedy-C0392B?style=flat-square)
 
 ---
 
-# 📌 What I'm Interested In
+# 🎯 Areas of Interest
 
-```text
-Backend Engineering
-Distributed Systems
-System Design
-AI / LLM Applications
-RAG & Information Retrieval
-Agentic AI
-Cloud-Native Architecture
-Event-Driven Systems
-High-Concurrency Systems
+![Backend Engineering](https://img.shields.io/badge/Backend_Engineering-2C3E50?style=flat-square)
+![System Design](https://img.shields.io/badge/System_Design-34495E?style=flat-square)
+![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-2980B9?style=flat-square)
+![AI Engineering](https://img.shields.io/badge/AI_Engineering-8E44AD?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-9B59B6?style=flat-square)
+![Cloud Native](https://img.shields.io/badge/Cloud_Native-16A085?style=flat-square)
+![Event Driven Systems](https://img.shields.io/badge/Event--Driven_Systems-1ABC9C?style=flat-square)
+
+---
+
+# 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aanandd02)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aanandd02)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/aanandd02/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aanandd9076@gmail.com)
+
+---
+
+<p align="center">
+  <b>Building scalable systems. Engineering intelligent software.</b>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aanandd02&label=Profile%20Views&style=flat" />
+</p>
